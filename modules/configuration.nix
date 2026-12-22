@@ -19,6 +19,7 @@
     pkgs.alt.slam.fish.passthru.services.etc
   ];
 
+
   # Hopefully enough to access local storage.
   boot.initrd.availableKernelModules = [
     "ahci"
@@ -31,7 +32,7 @@
     "virtio_pci"
     "virtio_scsi"
   ];
-
+  boot.kernelPackages = pkgs.linuxPackages_6_12;
   /*
     # To rename the zpool with the root file-system
     # use the boot.zfs.bindings option.
