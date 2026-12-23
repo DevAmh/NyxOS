@@ -19,6 +19,10 @@
     pkgs.alt.slam.fish.passthru.services.etc
   ];
 
+  # otherwise disko wont work
+  documentation.enable = false;
+
+
 
   # Hopefully enough to access local storage.
   boot.initrd.availableKernelModules = [
