@@ -15,7 +15,7 @@ rec {
     # nixpkgs overlays
     overlays = [(
       final: prev: {
-        pawprint = final.callPackage (self + /pkgs/pawprint) {};
+        pawprint = final.callPackage (self + /pkgs/pawprint) {inherit inputs;};
       }
     )];
 
