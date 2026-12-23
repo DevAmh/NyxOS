@@ -12,7 +12,11 @@ rec {
   slam = import slamSrc {
     system = "x86_64-linux";
     # nixpkgs overlays
-    overlays = [];
+    overlays = [(
+      final: prev: {
+        pawprint = final.callPackage ../../pkgs/pawprint {};
+      }
+    )];
 
     # Extend the pkgs.alt namespace here.
     altOverlays = {};

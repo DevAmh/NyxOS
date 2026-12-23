@@ -13,6 +13,10 @@
     # disko declaritive disk partitioning
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
+
+    # pawprint tmpfiles implementation
+    pawprint.url = "github:eweOS/pawprint";
+    pawprint.flake = false;
   };
 
   outputs = inputs: with inputs;
