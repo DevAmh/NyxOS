@@ -23,7 +23,7 @@
   flake-parts.lib.mkFlake {inherit inputs;} {
     imports = [./pkgs];
     flake.lib.slamSystem = import ./modules/slam.nix {
-      inherit inputs;
+      inherit inputs self;
     };
   };
 }
