@@ -36,4 +36,5 @@ rec {
 
   # Wipes, formats and mounts the disks in diskoConfig.
   diskoScript = disko._cliDestroyFormatMount layout pkgs;
+  anywhereDisko = disko.diskoScript layout pkgs;
 }
