@@ -18,7 +18,7 @@
   outputs = inputs: with inputs;
   flake-parts.lib.mkFlake {inherit inputs;} {
     imports = [./pkgs];
-    flake.lib.slamSystem = import ./modules/ai.nix {
+    flake.lib.slamSystem = import ./modules/slam.nix {
       inherit inputs;
     };
   };
