@@ -107,6 +107,7 @@
       screen
       tmux
       sbctl
+      limine
       ;
   };
 
