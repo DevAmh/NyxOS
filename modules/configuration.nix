@@ -85,7 +85,7 @@
 
     motd.text = ''
       Use 'doas' to get root.
-      Start sshd with "doas s6 live start sshd".
+      Start sshd with "doas s6 live start sshd".what
       A sample system configuration is at "/etc/slam".
       Good luck.
 
@@ -136,10 +136,15 @@
       substituters = [
         "https://narcache.informatics.coop"
         "https://cache.tvl.su"
+            "https://nix-community.cachix.org"
+
+            "https://cache.nixos.org/"
       ];
       trusted-public-keys = [
         "narcache.informatics.coop:S7aqboQhIrofJ6Oxc2mqy8rLnrnHOz8nBapwScBzbsE="
         "cache.tvl.su:kjc6KOMupXc1vHVufJUoDUYeLzbwSr9abcAKdn/U1Jk="
+        "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+        "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
       ];
       extra-substituters = [
         # https://cache.nixos.org
