@@ -23,8 +23,7 @@ rec {
     altOverlays = {};
   };
 
-  inher          #exec "${config.finit.package}/libexec/finit/tmpfiles" "$@"
-it (slam) pkgs lib;
+  inherit (slam) pkgs lib;
 
   os = slam.evalSlam {
 
