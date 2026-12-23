@@ -273,7 +273,7 @@
         passwordUsers = lib.mkOption {
           type = lib.types.listOf lib.types.str;
           default = [
-            config.users.users.name
+            config.users.users.guest
             "root"
           ];
           description = "Users the installer asks a password for.";
