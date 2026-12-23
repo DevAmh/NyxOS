@@ -12,7 +12,7 @@
 
     # disko declaritive disk partitioning
     disko.url = "github:nix-community/disko";
-    disko.flake = false;
+    disko.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = inputs: with inputs;

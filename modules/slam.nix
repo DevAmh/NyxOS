@@ -25,8 +25,8 @@ rec {
     # List of initial modules.
     modules = [
       ./configuration.nix
-      "${diskoSrc}/module.nix"
-      ./disko-compat.nix
+      ./system/disko.nix
+      ./system/nixos-compat.nix
     ] ++ modules;
 
   };
