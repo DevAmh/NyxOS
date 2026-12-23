@@ -27,6 +27,7 @@ rec {
       ./configuration.nix
       ./system/disko.nix
       ./system/nixos-compat.nix
+      inputs.disko.nixosModules.disko
     ] ++ modules;
 
   };
