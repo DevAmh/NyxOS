@@ -102,6 +102,7 @@
       pmutils
       screen
       tmux
+      sbctl
       ;
   };
 
