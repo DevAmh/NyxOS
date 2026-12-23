@@ -18,7 +18,7 @@
       infraKeyFile = "${ageKeyDir}/infra-keys.txt";
       passwdFile = user: "${passwdDir}/${user}";
 
-      #askpass = lib.getExe (pkgs.callPackage ./_helpers/askpass.nix { });
+      askpass = lib.getExe (pkgs.callPackage ./askpass.nix { });
       sbctl = lib.getExe pkgs.sbctl;
 
       renderStep =
