@@ -1,7 +1,8 @@
 {
   inputs,
   slamSrc ? inputs.slam,
-  diskoSrc ? inputs.disko
+  diskoSrc ? inputs.disko,
+  self
 }:
 
 {
@@ -14,7 +15,7 @@ rec {
     # nixpkgs overlays
     overlays = [(
       final: prev: {
-        pawprint = final.callPackage ../../pkgs/pawprint {};
+        pawprint = final.callPackage (self + /pkgs/pawprint) {};
       }
     )];
 
@@ -22,7 +23,8 @@ rec {
     altOverlays = {};
   };
 
-  inherit (slam) pkgs lib;
+  inher          #exec "${config.finit.package}/libexec/finit/tmpfiles" "$@"
+it (slam) pkgs lib;
 
   os = slam.evalSlam {
 
